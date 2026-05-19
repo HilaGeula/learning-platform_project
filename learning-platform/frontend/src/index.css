@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.prose-lesson h1 { @apply text-2xl font-bold mt-2 mb-4; }
+.prose-lesson h2 { @apply text-xl font-semibold mt-4 mb-2; }
+.prose-lesson p  { @apply my-2 leading-relaxed; }
+.prose-lesson ul { @apply list-disc pl-6 my-2; }
+.prose-lesson ol { @apply list-decimal pl-6 my-2; }
+.prose-lesson code { @apply bg-slate-100 px-1 rounded; }
